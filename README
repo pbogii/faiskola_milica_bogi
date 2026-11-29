@@ -1,1 +1,41 @@
-<3
+## Készítette:
+
+Éder Milica és Palotás Boglárka
+
+## A CSS és képekért felelős:
+
+Milica
+
+## A HTML oldalak és JAVA készítője:
+
+Boglárka
+
+## Használati útmutató
+
+### A weboldal megnyitása
+
+1. Töltsd le a projektet (GitHubon: Code → Download ZIP), és csomagold ki.
+2. Nyisd meg a kicsomagolt mappában az `index.html` fájlt dupla kattintással. Az oldal a böngészőben (Chrome, Edge, Firefox) megnyílik.
+3. A menüből elérhető a Főoldal, a Növények, a Rólunk és a Kosár oldal.
+
+### Megnyitás VS Code-ban (fejlesztéshez)
+
+1. Nyisd meg a projekt mappáját a VS Code-ban (File → Open Folder).
+2. Telepítsd a Live Server bővítményt.
+3. Kattints jobb gombbal az `index.html`-re, majd „Open with Live Server". Az oldal a http://127.0.0.1:5500 címen nyílik meg, és mentéskor magától frissül.
+
+### Fontos tudnivalók
+
+- A mappaszerkezetet ne változtasd meg (a `css/`, `js/` és `images/` mappák az `index.html` mellett legyenek), különben nem töltődik be a stílus és a kosár.
+- A kosár a böngészőben tárolja az adatokat, a „Megrendelés elküldése" gomb pedig megnyitja az e-mail-programot a kész megrendeléssel.
+- Mobilon a menü a „Menü" gombbal nyitható le.
+
+## Források
+
+## Képek
+
+A képek a Google-keresőből származnak.
+
+## Betűtípusok
+
+Georgia (címsorok) és Segoe UI/rendszer sans-serif (szöveg).
