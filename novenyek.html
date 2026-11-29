@@ -7,6 +7,34 @@
     <title>Növények</title>
 </head>
 <body>
-    
+    <header>
+        <div class="bar">
+            <a class="logo" href="index.html">Zöld<span>korona</span> Faiskola</a>
+            <input type="checkbox" id="menukapcs" class="rejtett-input" aria-label="Menü megnyitása">
+            <label class="menu" for="menukapcs">Menü</label>
+            <nav aria-label="Főmenü">
+                <ul>
+                    <li><a href="index.html">Főoldal</a></li>
+                    <li><a href="novenyek.html" aria-current="page">Növények</a></li>
+                    <li><a href="rolunk.html">Rólunk és kapcsolat</a></li>
+                    <li><a href="kosar.html">Kosár (<span id="db">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+</header>
+<main>
+    <section class="wrap">
+        <h1 class="oldalcim">Növényeink</h1>
+        <p>Kattints a fákra a részletekért, vagy tedd egyből a kosárba. Az árak 120-150 csemetékre vonatkoznak.</p>
+        <div class="racs">
+            <article class="kartya">
+                <a href="fa-tolgy.html">
+                    <img src="images/fa-tolgy.svg" alt="Kocsányos tölgy illusztráció">
+                </a>
+                <div><h3><a class="cimlink" href="fa-tolgy.html">Kocsányos tölgy</a></h3><p>Lassan növő, hosszú életű fa.</p><div class="sor"><span class="ar">6 900 Ft</span><span><a class="kicsi ures" href="fa-tolgy.html">Részletek</a> <button class="kicsi kosarba" data-id="tolgy">Kosárba</button></span></div></div></article>
+
+        </div>
+    </section>
+</main>
 </body>
 </html>
