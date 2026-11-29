@@ -7,6 +7,67 @@
     <title>Rólunk :3</title>
 </head>
 <body>
-    
+    <header>
+        <div class="bar">
+            <a class="logo" href="index.html">404 : CSEMETÉK NOT FOUND Faiskola</a>
+            <input type="checkbox"id="menukapcs" class="rejtett-input" aria-label="Menü megnyitása">
+            <label class="menu" for="menukapcs">Menü</label>
+            <nav aria-label="Főmenü">
+                <ul>
+                    <li><a href="index.html" >Főoldal</a></li>
+                    <li><a href="novenyek.html">Növények</a></li>
+                    <li><a href="rolunk.html" aria-current="page">Rólunk</a></li>
+                    <li><a href="kosar.html" >Kosár</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="csemete">
+            <div class="wrap">
+                <div class="ketto">
+                    <div>
+                        <h1 class="oldalcim">Rólunk</h1>
+                        <p> A "404 : CSEMETÉK NOT FOUND" FAiskolát 2008-ban a családunk együtt alapította. Egy kis kertből hektor méretű vállalkozás lett. Viszont a célunk egy maradt: Legyen a jövőnkben is tiszta levegőnk. </p>
+                        <p>A magokat helyi állományból gyűjtjük, és vegyszermentesen neveljük, amíg a csemete eléri az eladható méretet.</p>
+                    <div class="szamok">
+                        <div><b>+15</b> Év tapasztalat</div>
+                        <div><b>2</b> megbízható család</div>
+                        <div><b>3 ha</b> faiskola</div>
+                    </div>
+                    </div>
+                        <img src="" alt="Facsemeték sorban">
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap">
+            <div class="ketto">
+                <h2>Kapcsolat</h2>
+                <p><strong>Cím:</strong> 6100 Kiskunfélegyháza, Erdő utca 12.<br>
+                <strong>Nyitva:</strong> hétfő–péntek 8–17, szombat 8–12<br>
+                <strong>E-mail:</strong> <a href="mailto:info@404csemetenotfound.com">info@404csemetenotfound.com</a></p>
+                <p>Írj nekünk, ha tanácsot szeretnél a fajtaválasztáshoz, vagy időpontot kérnél a faiskola megtekintésére.</p>
+            </div>
+            <form action="mailto:info@404csemetenotfound.com" method="post" enctype="text/plain">
+                <label for="nev">Név</label>
+                <input id="nev" name="Név" autocomplete="name" required>
+
+                <label for="email">E-mail-cím</label>
+                <input id="email" name="E-mail" type="email" autocomplete="email" required>
+
+                <label for="tema">Téma</label>
+                <select id="tema" name="Téma"><option>Árajánlat</option><option>Ültetési tanács</option><option>Látogatás</option></select>
+
+                <label for="uzi">Üzenet</label>
+                <textarea id="uzi" name="Üzenet" rows="4" required minlength="10"></textarea>
+
+                <p class="fent"><button class="gomb" type="submit">Üzenet küldése</button></p>
+            </form>
+            </div>
+        </section>
+    </main>
+    <footer>© 2026 404 : CSEMETE NOT FOUND Faiskola</footer>
+    <script src="js/main.js"></script>
 </body>
 </html>

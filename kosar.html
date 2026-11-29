@@ -6,6 +6,45 @@
     <title>Document</title>
 </head>
 <body>
-    
+        <header>
+        <div class="bar">
+            <a class="logo" href="index.html">404 : CSEMETÉK NOT FOUND Faiskola</a>
+            <input type="checkbox"id="menukapcs" class="rejtett-input" aria-label="Menü megnyitása">
+            <label class="menu" for="menukapcs">Menü</label>
+            <nav aria-label="Főmenü">
+                <ul>
+                    <li><a href="index.html" >Főoldal</a></li>
+                    <li><a href="novenyek.html">Növények</a></li>
+                    <li><a href="rolunk.html">Rólunk</a></li>
+                    <li><a href="kosar.html" aria-current="page">Kosár (<span id="db">0</span>)</a></li>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="wrap">
+            <h1 class="oldalcim">Kosarad</h1>
+            <div id="kosar-lista"></div>
+            <form id="rendeles" action="mailto:info@404csemetenotfound.com" method="post" enctype="text/plain" hidden></form>
+                <h2>Megrendelés</h2>
+                
+                <label for="nev">Név</label>
+                <input id="nev" name="Név" autocomplete="name" required>
+
+                <label for="email">E-mail-cím</label>
+                <input id="email" name="E-mail" type="email" autocomplete="email" required>
+
+                <label for="cim">Szállítási cím vagy személyes átvétel</label>
+                <input id="cim" name="Cím" autocomplete="street-address" required>
+
+                <input type="hidden" name="Rendelés" id="rendeles-szoveg">
+
+                <p class="fent"><button class="gomb" type="submit">Megrendelés elküldése</button></p>
+                <p>A gomb megnyitja az e-mail-programodat a kész megrendeléssel.</p>
+            </form>
+        </section>
+    </main>
+    <footer>© 2026 404 : CSEMETE NOT FOUND Faiskola</footer>
+    <script src="js/main.js"></script>
 </body>
 </html>

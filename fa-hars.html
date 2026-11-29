@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Növények</title>
+</head>
+<body>
+    <header>
+        <div class="bar">
+            <a class="logo" href="index.html">404 : CSEMETÉK NOT FOUND Faiskola</a>
+            <input type="checkbox"id="menukapcs" class="rejtett-input" aria-label="Menü megnyitása">
+            <label class="menu" for="menukapcs">Menü</label>
+            <nav aria-label="Főmenü">
+                <ul>
+                    <li><a href="index.html" >Főoldal</a></li>
+                    <li><a href="novenyek.html" aria-current="page">Növények</a></li>
+                    <li><a href="rolunk.html">Rólunk</a></li>
+                    <li><a href="kosar.html">Kosár</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+    <section class="wrap">
+        <p class="vissza"><a href="novenyek.html">← Vissza a növényekhez</a></p>
+        <div class="reszlet">
+            <img src="" alt="Kislevelű hárs illusztráció">
+        <div>
+            <h1 class="oldalcim">Kislevelű hárs</h1>
+            <p>Szív alakú levelű, hosszú életű díszfa, amely júniusban-júliusban illatos virágaival a méhek kedvence. Virágából kiváló tea készíthető. Sűrű lombja jó árnyékot ad, a városi környezetet is jól tűri, ezért utcai fasorokba és kertekbe egyaránt népszerű.</p>
+            <ul class="adatok">
+                <li><span>Kifejlett magasság</span><b>20–30 m</b></li>
+                <li><span>Fényigény</span><b>Napos / Félárnyék</b></li>
+                <li><span>Talaj</span><b>Mély, tápanyagdús, kissé nedves</b></li>
+                <li><span>Csemete kora</span><b>3 éves</b></li>
+            </ul>
+            <p class="nagyar">6 900 Ft</p>
+        <label for="mennyiseg">Darabszám</label>
+        <input id="mennyiseg" type="number" min="1" max="20" value="1" class="szam">
+        <p class="fent">
+            <button class="gomb kosarba" data-id="hars">Kosárba teszem</button> 
+            <a class="kicsi ures" href="kosar.html">Kosár megtekintése</a>
+        </p>
+        <p id="visszajelzes" role="status"></p>
+        </div>
+        </div>
+    </section>
+    <footer>© 2026 404 : CSEMETE NOT FOUND Faiskola</footer>
+    <script src="js/main.js"></script>
+</body>
